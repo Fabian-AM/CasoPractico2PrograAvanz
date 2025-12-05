@@ -1,0 +1,15 @@
+D:\Fidelitas\7.Setimo Cuatri\Programacion Avanzada Web\Semana 13\Caso2\InventarioAPI.BLL\bin\Debug\net8.0\Inventario.BLL.deps.json
+D:\Fidelitas\7.Setimo Cuatri\Programacion Avanzada Web\Semana 13\Caso2\InventarioAPI.BLL\bin\Debug\net8.0\Inventario.BLL.dll
+D:\Fidelitas\7.Setimo Cuatri\Programacion Avanzada Web\Semana 13\Caso2\InventarioAPI.BLL\bin\Debug\net8.0\Inventario.BLL.pdb
+D:\Fidelitas\7.Setimo Cuatri\Programacion Avanzada Web\Semana 13\Caso2\InventarioAPI.BLL\bin\Debug\net8.0\Inventario.DAL.dll
+D:\Fidelitas\7.Setimo Cuatri\Programacion Avanzada Web\Semana 13\Caso2\InventarioAPI.BLL\bin\Debug\net8.0\Inventario.DAL.pdb
+D:\Fidelitas\7.Setimo Cuatri\Programacion Avanzada Web\Semana 13\Caso2\InventarioAPI.BLL\obj\Debug\net8.0\Inventario.BLL.csproj.AssemblyReference.cache
+D:\Fidelitas\7.Setimo Cuatri\Programacion Avanzada Web\Semana 13\Caso2\InventarioAPI.BLL\obj\Debug\net8.0\Inventario.BLL.GeneratedMSBuildEditorConfig.editorconfig
+D:\Fidelitas\7.Setimo Cuatri\Programacion Avanzada Web\Semana 13\Caso2\InventarioAPI.BLL\obj\Debug\net8.0\Inventario.BLL.AssemblyInfoInputs.cache
+D:\Fidelitas\7.Setimo Cuatri\Programacion Avanzada Web\Semana 13\Caso2\InventarioAPI.BLL\obj\Debug\net8.0\Inventario.BLL.AssemblyInfo.cs
+D:\Fidelitas\7.Setimo Cuatri\Programacion Avanzada Web\Semana 13\Caso2\InventarioAPI.BLL\obj\Debug\net8.0\Inventario.BLL.csproj.CoreCompileInputs.cache
+D:\Fidelitas\7.Setimo Cuatri\Programacion Avanzada Web\Semana 13\Caso2\InventarioAPI.BLL\obj\Debug\net8.0\Inventar.ABAD7AFB.Up2Date
+D:\Fidelitas\7.Setimo Cuatri\Programacion Avanzada Web\Semana 13\Caso2\InventarioAPI.BLL\obj\Debug\net8.0\Inventario.BLL.dll
+D:\Fidelitas\7.Setimo Cuatri\Programacion Avanzada Web\Semana 13\Caso2\InventarioAPI.BLL\obj\Debug\net8.0\refint\Inventario.BLL.dll
+D:\Fidelitas\7.Setimo Cuatri\Programacion Avanzada Web\Semana 13\Caso2\InventarioAPI.BLL\obj\Debug\net8.0\Inventario.BLL.pdb
+D:\Fidelitas\7.Setimo Cuatri\Programacion Avanzada Web\Semana 13\Caso2\InventarioAPI.BLL\obj\Debug\net8.0\ref\Inventario.BLL.dll

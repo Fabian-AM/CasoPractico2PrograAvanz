@@ -1,0 +1,19 @@
+[
+  {
+    "Name": "Nuevo perfil",
+    "Projects": [
+      {
+        "Path": "InventariosAPI\\Inventario.API.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "Ordenes.API\\Ordenes.API.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "SistemaMVC\\SistemaMVC.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

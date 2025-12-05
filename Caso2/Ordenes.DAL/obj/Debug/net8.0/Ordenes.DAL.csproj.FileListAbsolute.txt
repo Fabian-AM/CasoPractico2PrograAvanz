@@ -1,0 +1,11 @@
+D:\Fidelitas\7.Setimo Cuatri\Programacion Avanzada Web\Semana 13\Caso2\Ordenes.DAL\bin\Debug\net8.0\Ordenes.DAL.deps.json
+D:\Fidelitas\7.Setimo Cuatri\Programacion Avanzada Web\Semana 13\Caso2\Ordenes.DAL\bin\Debug\net8.0\Ordenes.DAL.dll
+D:\Fidelitas\7.Setimo Cuatri\Programacion Avanzada Web\Semana 13\Caso2\Ordenes.DAL\bin\Debug\net8.0\Ordenes.DAL.pdb
+D:\Fidelitas\7.Setimo Cuatri\Programacion Avanzada Web\Semana 13\Caso2\Ordenes.DAL\obj\Debug\net8.0\Ordenes.DAL.GeneratedMSBuildEditorConfig.editorconfig
+D:\Fidelitas\7.Setimo Cuatri\Programacion Avanzada Web\Semana 13\Caso2\Ordenes.DAL\obj\Debug\net8.0\Ordenes.DAL.AssemblyInfoInputs.cache
+D:\Fidelitas\7.Setimo Cuatri\Programacion Avanzada Web\Semana 13\Caso2\Ordenes.DAL\obj\Debug\net8.0\Ordenes.DAL.AssemblyInfo.cs
+D:\Fidelitas\7.Setimo Cuatri\Programacion Avanzada Web\Semana 13\Caso2\Ordenes.DAL\obj\Debug\net8.0\Ordenes.DAL.csproj.CoreCompileInputs.cache
+D:\Fidelitas\7.Setimo Cuatri\Programacion Avanzada Web\Semana 13\Caso2\Ordenes.DAL\obj\Debug\net8.0\Ordenes.DAL.dll
+D:\Fidelitas\7.Setimo Cuatri\Programacion Avanzada Web\Semana 13\Caso2\Ordenes.DAL\obj\Debug\net8.0\refint\Ordenes.DAL.dll
+D:\Fidelitas\7.Setimo Cuatri\Programacion Avanzada Web\Semana 13\Caso2\Ordenes.DAL\obj\Debug\net8.0\Ordenes.DAL.pdb
+D:\Fidelitas\7.Setimo Cuatri\Programacion Avanzada Web\Semana 13\Caso2\Ordenes.DAL\obj\Debug\net8.0\ref\Ordenes.DAL.dll

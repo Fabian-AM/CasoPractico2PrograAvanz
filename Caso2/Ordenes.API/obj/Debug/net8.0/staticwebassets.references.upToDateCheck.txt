@@ -1,0 +1,3 @@
+D:\Fidelitas\7.Setimo Cuatri\Programacion Avanzada Web\Semana 13\Caso2\InventariosAPI\obj\Debug\net8.0\staticwebassets.build.json
+D:\Fidelitas\7.Setimo Cuatri\Programacion Avanzada Web\Semana 13\Caso2\InventariosAPI\obj\Debug\net8.0\staticwebassets.build.json
+D:\Fidelitas\7.Setimo Cuatri\Programacion Avanzada Web\Semana 13\Caso2\InventariosAPI\obj\Debug\net8.0\staticwebassets.build.json

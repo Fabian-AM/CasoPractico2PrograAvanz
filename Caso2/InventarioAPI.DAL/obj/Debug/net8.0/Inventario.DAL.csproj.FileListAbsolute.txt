@@ -1,0 +1,11 @@
+D:\Fidelitas\7.Setimo Cuatri\Programacion Avanzada Web\Semana 13\Caso2\InventarioAPI.DAL\bin\Debug\net8.0\Inventario.DAL.deps.json
+D:\Fidelitas\7.Setimo Cuatri\Programacion Avanzada Web\Semana 13\Caso2\InventarioAPI.DAL\bin\Debug\net8.0\Inventario.DAL.dll
+D:\Fidelitas\7.Setimo Cuatri\Programacion Avanzada Web\Semana 13\Caso2\InventarioAPI.DAL\bin\Debug\net8.0\Inventario.DAL.pdb
+D:\Fidelitas\7.Setimo Cuatri\Programacion Avanzada Web\Semana 13\Caso2\InventarioAPI.DAL\obj\Debug\net8.0\Inventario.DAL.GeneratedMSBuildEditorConfig.editorconfig
+D:\Fidelitas\7.Setimo Cuatri\Programacion Avanzada Web\Semana 13\Caso2\InventarioAPI.DAL\obj\Debug\net8.0\Inventario.DAL.AssemblyInfoInputs.cache
+D:\Fidelitas\7.Setimo Cuatri\Programacion Avanzada Web\Semana 13\Caso2\InventarioAPI.DAL\obj\Debug\net8.0\Inventario.DAL.AssemblyInfo.cs
+D:\Fidelitas\7.Setimo Cuatri\Programacion Avanzada Web\Semana 13\Caso2\InventarioAPI.DAL\obj\Debug\net8.0\Inventario.DAL.csproj.CoreCompileInputs.cache
+D:\Fidelitas\7.Setimo Cuatri\Programacion Avanzada Web\Semana 13\Caso2\InventarioAPI.DAL\obj\Debug\net8.0\Inventario.DAL.dll
+D:\Fidelitas\7.Setimo Cuatri\Programacion Avanzada Web\Semana 13\Caso2\InventarioAPI.DAL\obj\Debug\net8.0\refint\Inventario.DAL.dll
+D:\Fidelitas\7.Setimo Cuatri\Programacion Avanzada Web\Semana 13\Caso2\InventarioAPI.DAL\obj\Debug\net8.0\Inventario.DAL.pdb
+D:\Fidelitas\7.Setimo Cuatri\Programacion Avanzada Web\Semana 13\Caso2\InventarioAPI.DAL\obj\Debug\net8.0\ref\Inventario.DAL.dll
